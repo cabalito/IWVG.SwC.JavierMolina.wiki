@@ -7,7 +7,7 @@ Welcome to the IWVG.SwC.JavierMolina wiki!
 ###   A parte del constructor y los métodos Getters, la clase posee el método: 
           -FullName: Retorna la concatenación del nombre junto con los apellidos, añadiendo un espacio entre ellos
           -Initial: Obtiene la primera letra mayúscula del nombre seguida de un punto
-###   Se plantean las siguientes mejoras:       
+###   Se plantean las siguientes mejoras para la clase User:       
       Feature 1:
           -Añadir el método "InitialWithFamilyName" a la clase "User": el método  método "InitialWithFamilyName"
           devolverá la inicial del nombre, seguida de un punto y de la inicial del apellido. Por ejemplo: el 
@@ -24,7 +24,7 @@ Welcome to the IWVG.SwC.JavierMolina wiki!
           -Phase: Obtiene el valor de la tangente del punto
           -TranslateOrigin: Traslada el punto en los ejes "x" e "y"
           -ToString: Retorna los valores por pantalla con el formato Point[x,y] donde "x" e "y" representan el punto
-### Se plantean las siguientes mejoras:
+### Se plantean las siguientes mejoras para la clase Point:
        Feature 2:
           -Añadir el método "Sum" a la clase "Point". La función Sum(Point p) suma a las coordenadas del 
           punto actual a las del punto que se le pasa por parámetro; es decir, new Point(1,2).sum(Point(2,3))
@@ -41,7 +41,7 @@ Welcome to the IWVG.SwC.JavierMolina wiki!
            -Size: Obtiene el número de elementos que tiene el array
            -Sum: Obtiene la suma de todos elementos de la colección
            -Higher: Obtiene el mayor elemento de entre los que forman las colección
-### Se plantean las siguientes mejoras:
+### Se plantean las siguientes mejoras para la clase DecimalCollection:
           Feature 3:
           -Añadir el método "Remove" a la clase "DecimalCollection". La función Remove(int position) elimina 
           el elemento que ocupa la posición "position" devolviendo su valor; en caso en el que este no exista,
@@ -59,7 +59,7 @@ Welcome to the IWVG.SwC.JavierMolina wiki!
            Maneja fracciones matemáticas.
 ###   A parte del constructor y los métodos Getters, la clase posee el método: 
            - Decimal: Obtiene el resultado de dividir el numerador entre el denominador
-### Se plantean las siguientes mejoras:
+### Se plantean las siguientes mejoras para la clase Fraction:
         Feature 4.1:
           -Añadir el método "sum" a la clase "Fraction". La función sum(Fraction fraction) calcula 
           la suma de la fracción actual con la fracción que se le pasa como parámetro.Por ejemplo, 
